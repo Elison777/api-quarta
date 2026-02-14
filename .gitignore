@@ -10,3 +10,4 @@ sessao-whatsapp/
 # Agendamentos
 agendamentos.json
 
+.wwebjs_cache/ 
