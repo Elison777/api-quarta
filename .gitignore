@@ -1,0 +1,12 @@
+# Dependências
+node_modules/
+
+# Configuração local (não commitar senhas)
+.env
+
+# Sessão do WhatsApp (dados locais do login)
+sessao-whatsapp/
+
+# Agendamentos
+agendamentos.json
+
